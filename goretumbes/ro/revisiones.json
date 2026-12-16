@@ -89,6 +89,15 @@
    "despues": 32410442.63,
    "motivo": "Las cifras del día pasaron de Consulta Amigable a Datos Abiertos; el ritmo y el detalle de Datos Abiertos pasaron del 04/12/2026 al 05/12/2026.",
    "tipo": "fuente"
+  },
+  {
+   "registrado": "2026-12-16T16:29",
+   "corte": "2026-12-15",
+   "indicador": "Riesgo estimado (ejecución reciente)",
+   "antes": 22758565.59,
+   "despues": 23168398.55,
+   "motivo": "Las cifras del día pasaron de Consulta Amigable a Datos Abiertos; el ritmo y el detalle de Datos Abiertos pasaron del 14/12/2026 al 15/12/2026.",
+   "tipo": "fuente"
   }
  ],
  "primera_publicacion": {
